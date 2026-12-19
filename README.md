@@ -8,7 +8,7 @@
 | Input | Output                                       |
 |-------|----------------------------------------------|
 | 1     | 101.25&nbsp;&nbsp;201.50&nbsp;&nbsp;301.75&nbsp;&nbsp;402.00&nbsp;&nbsp;502.75 |
-# Date : 
+# Date : 09.12.2026
 # Aim:
 To develop a C program using the static storage class in a function with a parameter and without a return value to display the required output.
 # Algorithm:
@@ -33,7 +33,11 @@ To develop a C program using the static storage class in a function with a param
 ### Step 8:
   Stop
 # Program:
+<img width="460" height="345" alt="image" src="https://github.com/user-attachments/assets/bbe061d6-b1a4-442e-9e04-3d5d7954cdb5" />
+
 # Output:
+<img width="607" height="105" alt="image" src="https://github.com/user-attachments/assets/b8be2499-272d-44eb-a3f0-9b28ef6588d5" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -42,7 +46,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-6- Module 6 - FoC
 # Ex.No:27
   Implement a C program to perform arithmetic operations (addition, subtraction, multiplication, division) on two integers using function pointers. The user should input two numbers and select the desired operation from a menu.
-# Date : 
+# Date : 09.12.2026
 # Aim:
   To implement a C program that uses function pointers to perform arithmetic operations (add, subtract, multiply, divide) on two integers based on user choice.
 # Algorithm:
@@ -79,7 +83,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11:
   Stop
 # Program:
+<img width="565" height="817" alt="image" src="https://github.com/user-attachments/assets/8ee3c52e-aaa1-4dd0-91c5-26ebde496b46" />
+
 # Output:
+<img width="401" height="610" alt="image" src="https://github.com/user-attachments/assets/761568aa-a5ad-47fc-ac52-3b8a811ab012" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -87,7 +95,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-6- Module 6 - FoC
 # Ex.No:28
   Develop a C program to store details of n employees (employee number, name, and salary) using structures, and display the employee(s) with the highest salary.
-# Date : 
+# Date : 09.12.2026
 # Aim:
   To develop and implement a C program that uses a structure to store employee details (employee number, name, and salary) and determine the employee(s) with the highest salary.
 # Algorithm:
@@ -123,7 +131,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+<img width="582" height="692" alt="image" src="https://github.com/user-attachments/assets/c60f8e2b-1ce1-466b-8ab0-d8ec0ca1395d" />
+
 # Output:
+<img width="446" height="320" alt="image" src="https://github.com/user-attachments/assets/8947c3c6-4f9a-497d-9a3f-e052704cf186" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -132,7 +144,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-6- Module 6 - FoC
 # Ex.No:29
   Create the C program to calculate the present age of a person by passing structure as a reference.
-# Date : 
+# Date : 09.12.2026
 # Aim:
   To create a C program that uses a structure to store the current date and birth date, and to calculate the person’s present age in years, months, and days by passing the structure as a reference.
 # Algorithm:
@@ -166,7 +178,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 9:
   Stop
 # Program:
+<img width="693" height="522" alt="image" src="https://github.com/user-attachments/assets/865636fe-e586-417a-8e05-e7e83b605f72" />
+
 # Output:
+<img width="427" height="92" alt="image" src="https://github.com/user-attachments/assets/d04fbbfb-b58c-42c0-9aee-038f432c4214" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -175,7 +191,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-6- Module 6 - FoC
 # Ex.No:30
   Build a C program to demonstrate the use of a pointer to a union. Store an integer value in a union, access it using a union pointer, and display it as both an integer and a character.
-# Date : 
+# Date : 09.12.2026
 # Aim:
   To build a program in C that uses a pointer to a union to store an integer value and display it in both integer and character format.
 # Algorithm:
@@ -202,7 +218,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+<img width="401" height="272" alt="image" src="https://github.com/user-attachments/assets/be6be1d8-8c36-4876-8d10-d8ba9628e098" />
+
 # Output:
+<img width="433" height="111" alt="image" src="https://github.com/user-attachments/assets/aaf02486-570c-4d68-9d7a-4c38ce1433e3" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
